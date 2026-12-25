@@ -1,0 +1,10 @@
+name: ara4158
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Hygiene & Bathing Chronicler — Chronicler for hygiene & bathing with a timeline, described photos, milestones and a look back (ARA 4158, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4158:
+    main: src/main.cr
